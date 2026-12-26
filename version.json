@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/habtshd/aac-updates/releases/download/v1.0.2/aac-1.0.2.apk",
-  "sha256": "fd289cc9475d44ff174be94af0401d6810ece3faf887c45610c1df5ad9f64333",
-  "notes": "ማሻሻያ: አዲስ ስሪት 1.0.2",
+  "latestVersionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/habtshd/aac-updates/releases/download/v1.0.3/aac-1.0.3.apk",
+  "sha256": "5c2af714e1d3d850bc4d0d38a639caac6fa143df9d59fba7ae75aa4018804a42",
+  "notes": "ማሻሻያ: አዲስ ስሪት 1.0.3",
   "mandatory": false
 }
