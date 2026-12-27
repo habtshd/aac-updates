@@ -1,8 +1,8 @@
-{
-  "latestVersionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/habtshd/aac-updates/releases/download/v1.0.6/aac-1.0.6.apk",
-  "sha256": "2b9e7735a0777bdc39d8bc2195f3ded6fc98989486c14fc7f5668720c0f3b5f5",
-  "notes": "ማሻሻያ: አዲስ ስሪት 1.0.6",
-  "mandatory": false
+﻿{
+    "latestVersionCode":  8,
+    "versionName":  "1.0.7",
+    "apkUrl":  "https://github.com/habtshd/aac-updates/releases/download/v1.0.7/aac-1.0.7.apk",
+    "sha256":  "bafcad03e843def5a5b68507350904259ea26e6b09c3a7470a733cfaae6d4098",
+    "notes":  "ማሻሻያ: ሁሉም የዋና ገፅ ካርዶች በቅንብሮች ውስጥ ሊበሩ እና ሊጠፉ ይችላሉ",
+    "mandatory":  false
 }
