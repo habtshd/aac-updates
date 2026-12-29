@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  13,
-    "versionName":  "1.0.12",
-    "apkUrl":  "https://github.com/habtshd/aac-updates/releases/download/v1.0.12/aac-1.0.12.apk",
-    "sha256":  "9d16a78c9ef7d1264249a23d31a9cbc9067beb6436692d854690d2d8437efd63",
-    "notes":  "v1.0.12: trimmed/regenerated audio, 63% smaller APK, background auto-update, full PRO gating",
-    "mandatory":  false
+  "latestVersionCode": 14,
+  "versionName": "1.0.13",
+  "apkUrl": "https://github.com/habtshd/aac-updates/releases/download/v1.0.13/aac-1.0.13.apk",
+  "sha256": "1c05752e0b7b15080e76435b69ab78df83a882f5a676bb17e1240a0d10626190",
+  "notes": "v1.0.13: audited and regenerated Amharic female bundled audio (airport, chest, drank_verb, embarrassed, excited, god_bless_you), plus all v6 voice-pack fixes and clinical portal/PRO updates.",
+  "mandatory": false
 }
