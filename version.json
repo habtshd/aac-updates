@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  2,
-    "versionName":  "1.0.1",
-    "apkUrl":  "https://github.com/habtshd/aac-updates/releases/download/v1.0.1/aac-1.0.1.apk",
-    "sha256":  "cd8b2b42f6e03ec603b8ff996cba1d028836e1a44c8d1f43357b9346aec65be8",
-    "notes":  "Update available",
+    "latestVersionCode":  21,
+    "versionName":  "1.0.20",
+    "apkUrl":  "https://github.com/habtshd/aac-updates/releases/download/v1.0.20/aac-1.0.20.apk",
+    "sha256":  "b5bd9aaeb2640e74a7ef04c7794875d35c2fb23af9b96fdf5e47b5b28323a875",
+    "notes":  "Clearer Amharic voice and words, and your changes are saved more reliably.",
     "mandatory":  false
 }
